@@ -28,3 +28,7 @@ Acessos.txt
 *.njsproj
 *.sln
 *.sw?
+
+# Pastas de trabalho temporarias das sessoes do Claude
+_sync_tmp/
+_to_delete/
